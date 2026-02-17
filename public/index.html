@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My YouTube Downloader</title>
+    <style>
+        body { font-family: sans-serif; display: flex; flex-direction: column; align-items: center; padding-top: 50px; background: #f0f2f5; }
+        .card { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        input { width: 300px; padding: 10px; border: 1px solid #ddd; border-radius: 5px; margin-right: 10px; }
+        button { padding: 10px 20px; background: #ff0000; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+        button:hover { background: #cc0000; }
+        .note { margin-top: 15px; font-size: 0.8em; color: #666; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>YouTube保存くん</h1>
+        <form action="/download" method="get">
+            <input type="text" name="url" placeholder="https://www.youtube.com/watch?v=..." required>
+            <button type="submit">ダウンロード</button>
+        </form>
+        <div class="note">
+            ※ダウンロード開始まで数秒かかる場合があります。<br>
+            ※個人利用の範囲で楽しんでください。
+        </div>
+    </div>
+</body>
+</html>
